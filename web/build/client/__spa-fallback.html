@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="/icon.svg" rel="icon"/><meta content="#e4eaeb" name="theme-color"/><meta content="noindex" name="robots"/><link as="style" href="/assets/__reflex_global_styles-Dd8hPoaq.css" rel="preload"/><link rel="modulepreload" href="/assets/manifest-192db859.js"/><link rel="modulepreload" href="/assets/entry.client-BO4de0Gr.js"/><link rel="modulepreload" href="/assets/components-CI4-GiTS.js"/><link rel="modulepreload" href="/assets/react-dom-0mqAPb2F.js"/><link rel="modulepreload" href="/assets/root-Cy487mCx.js"/><link rel="modulepreload" href="/assets/link-BXv5o6df.js"/><link rel="modulepreload" href="/assets/state-DvVIVKCz.js"/><link rel="modulepreload" href="/assets/emotion-react.browser.esm-xag8WKlB.js"/><link rel="modulepreload" href="/assets/reflex-env-D0_wdCF0.js"/><script>
+// Only run in browser environment, not during SSR
+if (typeof document !== 'undefined') {
+    try {
+        const theme = localStorage.getItem("theme") || 'system';
+        const systemPreference = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        const resolvedTheme = theme === "system" ? systemPreference : theme;
+
+        // Apply theme immediately - blocks until complete
+        // Use classList to avoid overwriting other classes
+        document.documentElement.classList.remove("light", "dark");
+        document.documentElement.classList.add(resolvedTheme);
+        document.documentElement.style.colorScheme = resolvedTheme;
+
+    } catch (e) {
+        // Fallback to system preference on any error (resolve "system" to actual theme)
+        const fallbackTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.classList.remove("light", "dark");
+        document.documentElement.classList.add(fallbackTheme);
+        document.documentElement.style.colorScheme = fallbackTheme;
+    }
+}
+</script><script defer="" src="/app.js"></script><link href="/assets/__reflex_global_styles-Dd8hPoaq.css" rel="stylesheet" type="text/css"/></head><body><template></template><div data-is-root-theme="true" data-accent-color="gray" data-gray-color="gray" data-has-background="false" data-panel-background="translucent" data-radius="medium" data-scaling="100%" class="radix-themes css-0"></div><script>window.__reactRouterContext = {"basename":"/","future":{"unstable_customRouteDiscovery":false,"unstable_enableNodeReadableStream":false,"unstable_optimizeDeps":true},"routeDiscovery":{"mode":"initial"},"ssr":false,"isSpaMode":true,"unstable_apiOnly":false};window.__reactRouterContext.stream = new ReadableStream({start(controller){window.__reactRouterContext.streamController = controller;}}).pipeThrough(new TextEncoderStream());</script><script type="module" async="">import "/assets/manifest-192db859.js";
+import * as route0 from "/assets/root-Cy487mCx.js";
+  
+  window.__reactRouterRouteModules = {"root":route0};
+
+import("/assets/entry.client-BO4de0Gr.js");</script><!--$--><script>window.__reactRouterContext.streamController.enqueue("[{\"_1\":2,\"_3\":-5,\"_4\":-5},\"loaderData\",{},\"actionData\",\"errors\"]\n");</script><!--$--><script>window.__reactRouterContext.streamController.close();</script><!--/$--><!--/$--></body></html>

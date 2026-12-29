@@ -1,0 +1,10 @@
+.venv/
+.web/
+.states/
+__pycache__/
+.pytest_cache/
+data/
+drive.env
+assets/external/
+
+.ruff_cache/

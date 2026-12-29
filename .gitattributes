@@ -1,0 +1,4 @@
+web/** linguist-generated=true
+uv.lock linguist-generated=true
+*.bat text eol=crlf
+*.sh text eol=lf
